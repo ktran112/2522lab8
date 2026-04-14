@@ -10,7 +10,7 @@ public class Main
         final WorldList countries;
         final Game game;
 
-        countries = new WorldList("countries.txt");
+        countries = new WorldList("data/countries.txt");
         game = new Game(countries.getListOfCountries());
 
         game.startGame();
